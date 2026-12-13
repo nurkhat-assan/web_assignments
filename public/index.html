@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="/calculate-bmi" method="post">
+    <input
+        type = "number"
+        name = "weight"
+        placeholder = "Weight(kg)"
+        step = "any"
+        required
+    >
+    <input
+        type = "number"
+        name = "height"
+        placeholder = "Height(cm)"
+        step = "any"
+        required
+    >
+
+    <button type = "submit">Calculate</button>
+</form>
+
+<div id = "result"></div>
+
+<script>
+        const params = new URLSearchParams(window.location.search);
+
+        const bmi = params.get("bmi");
+        const category = params.get("category");
+        const error = params.get("error");
+
+        const result = document.getElementById("result");
+
+        if (error) {
+            result.textContent = "Invalid input!";
+        } else if (bmi && category) {
+            result.innerHTML = `
+                Your BMI: ${bmi}<br>
+                Category: ${category}
+            `;
+
+            result.className = category.toLowerCase().replace(" ", "");
+        }
+    </script>
+
+</body>
+</html>

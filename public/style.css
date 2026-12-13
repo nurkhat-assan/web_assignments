@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px 10px;
+    cursor: pointer;    
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.underweight {
+    color: blue;
+}
+
+.normalweight {
+    color: green;
+}
+
+.overweight {
+    color: orange;
+}
+
+.obese {
+    color: red;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 20px;
+    }
+
+    input {
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+}
