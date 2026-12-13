@@ -25,6 +25,7 @@ I also created the project files:
 - `public/style.css`
 
 **Screenshot 1 — Project Structure**
+
 ![alt text](image.png)
 
 ## 4. Express Server
@@ -48,6 +49,7 @@ app.use(express.static("public"));
 - `express.static("public")` makes the public folder available to the browser.
 
 **Screenshot 2 — Express Server**
+
 ![alt text](image-1.png)
 
 ## 5. GET Route and HTML Form
@@ -69,6 +71,7 @@ In `index.html`, I created two input fields:
 I also added a Calculate button. The form sends data to `/calculate-bmi` using the POST method.
 
 **Screenshot 3 — HTML Form**
+
 ![alt text](image-2.png)
 
 ## 6. POST Route and BMI Calculation
@@ -95,6 +98,7 @@ const bmi = weight / (heightMeter * heightMeter);
 After the calculation, the application selects a BMI category.
 
 **Screenshot 4 — BMI Calculation and Validation**
+
 ![alt text](image-3.png)
 
 ## 7. Displaying the Result
@@ -108,6 +112,7 @@ In `index.html`, JavaScript reads these values and displays the result on the pa
 If the input is invalid, the page shows an error message.
 
 **Screenshot 5 — Result on the Web Page**
+
 ![alt text](image-4.png)
 
 ## 8. CSS Styling
@@ -126,8 +131,6 @@ Each BMI category has a different color:
 - Overweight — orange.
 - Obese — red.
 
-I also added a media query for smaller screens.
-
 ## 9. Testing
 
 I tested the application with different weight and height values.
@@ -137,8 +140,11 @@ I checked all four BMI categories. I also tested invalid values, such as zero.
 The application showed the correct result or an error message.
 
 **Screenshot 6 — Testing Results**
+
 ![alt text](image-6.png)
+
 ![alt text](image-5.png)
+
 ![alt text](image-7.png)
 
 ## 10. Summary
